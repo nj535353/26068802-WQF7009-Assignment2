@@ -1,0 +1,192 @@
+C:\Users\魏善东\Desktop\7009-as2\xai-series\05_lrp_brain_xai.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load("outputs/best_model.pt")); model.eval()
+{
+ "A": {
+  "idx": 209,
+  "file": "meningioma_tumor\\image(95).jpg",
+  "label": "meningioma_tumor",
+  "pred": "meningioma_tumor",
+  "target_idx": 1,
+  "prob": [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "logits": [
+   -4.610000133514404,
+   15.961000442504883,
+   -2.746000051498413,
+   -5.76800012588501
+  ],
+  "lrp_sum": 2.584965705871582,
+  "lrp_pos_in_brain": 0.8367677927017212,
+  "cam_in_brain": 0.5074424147605896,
+  "brain_area": 0.4017685505574779,
+  "lrp_neg_share": 0.009886162355542183,
+  "spearman": 0.23017172355667934,
+  "top10_iou": 0.09523809523809523,
+  "lrp_peak_rc": [
+   6,
+   7
+  ],
+  "cam_peak_rc": [
+   7,
+   9
+  ],
+  "lrp_shape": [
+   1,
+   3,
+   255,
+   255
+  ],
+  "cam_raw_shape": [
+   15,
+   15
+  ]
+ },
+ "B": {
+  "idx": 31,
+  "file": "glioma_tumor\\image(37).jpg",
+  "label": "glioma_tumor",
+  "pred": "no_tumor",
+  "target_idx": 2,
+  "prob": [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "logits": [
+   -3.7920000553131104,
+   0.4749999940395355,
+   10.437999725341797,
+   -3.8369998931884766
+  ],
+  "lrp_sum": 1.5478929281234741,
+  "lrp_pos_in_brain": 0.7976418733596802,
+  "cam_in_brain": 0.777675211429596,
+  "brain_area": 0.6169473279507881,
+  "lrp_neg_share": 0.10666820406913757,
+  "spearman": -0.06315984657759223,
+  "top10_iou": 0.0,
+  "lrp_peak_rc": [
+   10,
+   2
+  ],
+  "cam_peak_rc": [
+   4,
+   6
+  ],
+  "lrp_shape": [
+   1,
+   3,
+   255,
+   255
+  ],
+  "cam_raw_shape": [
+   15,
+   15
+  ]
+ },
+ "C": {
+  "idx": 54,
+  "file": "glioma_tumor\\image(58).jpg",
+  "label": "glioma_tumor",
+  "pred": "glioma_tumor",
+  "target_idx": 0,
+  "prob": [
+   0.4941999912261963,
+   0.0284000001847744,
+   0.4771000146865845,
+   0.00019999999494757503
+  ],
+  "logits": [
+   2.428999900817871,
+   -0.42800000309944153,
+   2.4000000953674316,
+   -5.26800012588501
+  ],
+  "lrp_sum": 0.5530933737754822,
+  "lrp_pos_in_brain": 0.7496415972709656,
+  "cam_in_brain": 0.6874032616615295,
+  "brain_area": 0.6353863898500577,
+  "lrp_neg_share": 0.1788100302219391,
+  "spearman": 0.5121273005892649,
+  "top10_iou": 0.06976744186046512,
+  "lrp_peak_rc": [
+   8,
+   6
+  ],
+  "cam_peak_rc": [
+   3,
+   4
+  ],
+  "lrp_shape": [
+   1,
+   3,
+   255,
+   255
+  ],
+  "cam_raw_shape": [
+   15,
+   15
+  ]
+ }
+}
+metrics 0 306 1s
+metrics 10 306 9s
+metrics 20 306 17s
+metrics 30 306 25s
+metrics 40 306 33s
+metrics 50 306 41s
+metrics 60 306 49s
+metrics 70 306 57s
+metrics 80 306 65s
+metrics 90 306 73s
+metrics 100 306 81s
+metrics 110 306 89s
+metrics 120 306 97s
+metrics 130 306 104s
+metrics 140 306 112s
+metrics 150 306 120s
+metrics 160 306 128s
+metrics 170 306 136s
+metrics 180 306 144s
+metrics 190 306 152s
+metrics 200 306 160s
+metrics 210 306 168s
+metrics 220 306 176s
+metrics 230 306 184s
+metrics 240 306 192s
+metrics 250 306 200s
+metrics 260 306 208s
+metrics 270 306 216s
+metrics 280 306 224s
+metrics 290 306 232s
+metrics 300 306 240s
+                       mean       std    median
+brain_area_frac    0.661138  0.139425  0.687574
+lrp_pos_in_brain   0.823265  0.076322  0.835102
+cam_in_brain       0.723938  0.154467  0.723965
+lrp_neg_share      0.176830  0.110253  0.158387
+spearman_patch     0.383117  0.178517  0.418392
+top10_iou          0.214265  0.125932  0.210526
+del_auc_lrp        0.148034  0.124207  0.104851
+p_after50_lrp      0.185099  0.258437  0.067136
+del_auc_gradcam    0.180763  0.125447  0.162919
+p_after50_gradcam  0.217988  0.253082  0.109247
+del_auc_random     0.189317  0.145385  0.131525
+p_after50_random   0.195038  0.334910  0.033430
+       lrp_pos_in_brain  cam_in_brain  ...  del_auc_gradcam  del_auc_random
+label                                  ...                                 
+0              0.807232      0.661899  ...         0.164834        0.188009
+1              0.851782      0.701105  ...         0.216092        0.158494
+2              0.753539      0.648009  ...         0.318068        0.480297
+3              0.816630      0.860701  ...         0.115842        0.172140
+
+[4 rows x 7 columns]
+         del_auc_lrp  del_auc_gradcam  del_auc_random
+correct                                              
+False       0.178514         0.177610        0.238853
+True        0.135926         0.182016        0.169639

@@ -1,0 +1,114 @@
+{
+ "unreadable": [],
+ "modes": {
+  "RGB": 3264
+ },
+ "n_distinct_sizes": 440,
+ "top_sizes": [
+  [
+   [
+    512,
+    512
+   ],
+   2341
+  ],
+  [
+   [
+    236,
+    236
+   ],
+   79
+  ],
+  [
+   [
+    225,
+    225
+   ],
+   43
+  ],
+  [
+   [
+    442,
+    442
+   ],
+   22
+  ],
+  [
+   [
+    256,
+    256
+   ],
+   18
+  ]
+ ],
+ "md5": {
+  "dup_groups": 166,
+  "files_in_groups": 403,
+  "groups_within_train": 61,
+  "groups_within_test": 41,
+  "groups_cross_split": 64,
+  "test_files_with_train_duplicate": 88,
+  "groups_label_conflict": 0,
+  "cross_examples": [
+   [
+    "training/no_tumor/image(1).jpg",
+    "training/no_tumor/image(48).jpg",
+    "testing/no_tumor/image(25).jpg",
+    "testing/no_tumor/image(73).jpg"
+   ],
+   [
+    "training/no_tumor/image(10).jpg",
+    "testing/no_tumor/image(35).jpg"
+   ],
+   [
+    "training/no_tumor/image(11).jpg",
+    "testing/no_tumor/image(36).jpg"
+   ],
+   [
+    "training/no_tumor/image(12).jpg",
+    "training/no_tumor/image(54).jpg",
+    "testing/no_tumor/image(37).jpg",
+    "testing/no_tumor/image(79).jpg"
+   ],
+   [
+    "training/no_tumor/image(13).jpg",
+    "testing/no_tumor/image(38).jpg"
+   ]
+  ]
+ },
+ "dhash": {
+  "dup_groups": 320,
+  "files_in_groups": 781,
+  "groups_within_train": 86,
+  "groups_within_test": 29,
+  "groups_cross_split": 205,
+  "test_files_with_train_duplicate": 255,
+  "groups_label_conflict": 9,
+  "cross_examples": [
+   [
+    "training/glioma_tumor/gg (12).jpg",
+    "testing/glioma_tumor/image(76).jpg"
+   ],
+   [
+    "training/glioma_tumor/gg (369).jpg",
+    "testing/glioma_tumor/image(64).jpg",
+    "testing/glioma_tumor/image(65).jpg"
+   ],
+   [
+    "training/glioma_tumor/gg (444).jpg",
+    "testing/glioma_tumor/image(59).jpg"
+   ],
+   [
+    "training/glioma_tumor/gg (447).jpg",
+    "testing/glioma_tumor/image(60).jpg"
+   ],
+   [
+    "training/glioma_tumor/gg (585).jpg",
+    "training/glioma_tumor/gg (670).jpg",
+    "training/no_tumor/image(9).jpg",
+    "testing/no_tumor/image(34).jpg"
+   ]
+  ]
+ }
+}
+test exact-dup count 88 near-dup count 255

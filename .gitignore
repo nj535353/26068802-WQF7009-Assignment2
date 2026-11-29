@@ -1,0 +1,13 @@
+# dataset (download separately, see README)
+xai-series/data/brain_mri/training/
+xai-series/data/brain_mri/testing/
+Brain-Tumor-Classification-DataSet/
+evidence_git_clone/
+# model weights (published as a GitHub Release asset)
+*.pt
+*.pth
+# environments / caches
+.venv_gpu/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

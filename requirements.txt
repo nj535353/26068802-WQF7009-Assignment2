@@ -1,0 +1,12 @@
+# Versions used for the final run (Windows 10, RTX 3060 Laptop GPU)
+# Install PyTorch with CUDA 12.4 first:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.2.6
+scipy==1.15.3
+scikit-image==0.25.2
+scikit-learn==1.7.2
+matplotlib==3.10.9
+pandas
+pillow

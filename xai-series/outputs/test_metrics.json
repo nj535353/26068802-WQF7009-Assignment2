@@ -1,0 +1,136 @@
+{
+ "full": {
+  "n": 394,
+  "accuracy": 0.7741116751269036,
+  "macro_f1": 0.7536921394123697,
+  "balanced_acc": 0.7641100106317498,
+  "per_class": {
+   "glioma_tumor": {
+    "precision": 0.918918918918919,
+    "recall": 0.34,
+    "f1": 0.49635036496350365,
+    "support": 100
+   },
+   "meningioma_tumor": {
+    "precision": 0.6727272727272727,
+    "recall": 0.9652173913043478,
+    "f1": 0.7928571428571428,
+    "support": 115
+   },
+   "no_tumor": {
+    "precision": 0.7686567164179104,
+    "recall": 0.9809523809523809,
+    "f1": 0.8619246861924686,
+    "support": 105
+   },
+   "pituitary_tumor": {
+    "precision": 0.9827586206896551,
+    "recall": 0.7702702702702703,
+    "f1": 0.8636363636363636,
+    "support": 74
+   }
+  },
+  "cm": [
+   [
+    34,
+    44,
+    22,
+    0
+   ],
+   [
+    0,
+    111,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    103,
+    0
+   ],
+   [
+    3,
+    8,
+    6,
+    57
+   ]
+  ],
+  "tumour_sensitivity": 0.8927335640138409,
+  "no_tumour_specificity": 0.9809523809523809,
+  "false_negatives_tumour_as_none": 31,
+  "false_positives_none_as_tumour": 2,
+  "tumour_type_confusions": 56,
+  "mean_confidence": 0.9464129209518433,
+  "mean_conf_correct": 0.9733468294143677,
+  "mean_conf_wrong": 0.8541110754013062,
+  "ece_10bin": 0.1752181483555566
+ },
+ "dedup": {
+  "n": 306,
+  "accuracy": 0.7156862745098039,
+  "macro_f1": 0.6704062006889818,
+  "balanced_acc": 0.7688719153936545,
+  "per_class": {
+   "glioma_tumor": {
+    "precision": 0.918918918918919,
+    "recall": 0.34,
+    "f1": 0.49635036496350365,
+    "support": 100
+   },
+   "meningioma_tumor": {
+    "precision": 0.6809815950920245,
+    "recall": 0.9652173913043478,
+    "f1": 0.7985611510791367,
+    "support": 115
+   },
+   "no_tumor": {
+    "precision": 0.3541666666666667,
+    "recall": 1.0,
+    "f1": 0.5230769230769231,
+    "support": 17
+   },
+   "pituitary_tumor": {
+    "precision": 0.9827586206896551,
+    "recall": 0.7702702702702703,
+    "f1": 0.8636363636363636,
+    "support": 74
+   }
+  },
+  "cm": [
+   [
+    34,
+    44,
+    22,
+    0
+   ],
+   [
+    0,
+    111,
+    3,
+    1
+   ],
+   [
+    0,
+    0,
+    17,
+    0
+   ],
+   [
+    3,
+    8,
+    6,
+    57
+   ]
+  ],
+  "tumour_sensitivity": 0.8927335640138409,
+  "no_tumour_specificity": 1.0,
+  "false_negatives_tumour_as_none": 31,
+  "false_positives_none_as_tumour": 0,
+  "tumour_type_confusions": 56,
+  "mean_confidence": 0.9346936941146851,
+  "mean_conf_correct": 0.9664224982261658,
+  "mean_conf_wrong": 0.8548246622085571,
+  "ece_10bin": 0.22276316992208067
+ }
+}

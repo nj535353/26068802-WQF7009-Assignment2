@@ -1,0 +1,31 @@
+device: cuda:0 NVIDIA GeForce RTX 3060 Laptop GPU
+class_to_idx train: {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+class_to_idx test : {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+n_train 2870 n_test 394
+{'fit': 2440, 'val': 430, 'fit_per_class': {'glioma_tumor': 702, 'meningioma_tumor': 699, 'no_tumor': 336, 'pituitary_tumor': 703}, 'val_per_class': {'glioma_tumor': 124, 'meningioma_tumor': 123, 'no_tumor': 59, 'pituitary_tumor': 124}, 'test_exact_dup_of_train': 88}
+batch 16 amp True
+C:\Users\魏善东\Desktop\7009-as2\xai-series\05_lrp_brain_train_gpu.py:58: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=AMP)  # mixed precision for training only (6 GB laptop GPU)
+{'epoch': 1, 'train_loss': 0.8392658905904801, 'val_loss': 0.42022693157196045, 'val_acc': 0.830232560634613, 'sec': 48.69964385032654}
+max_mem_GB 4.36
+{'epoch': 2, 'train_loss': 0.377959762049503, 'val_loss': 0.24424414336681366, 'val_acc': 0.9093023538589478, 'sec': 48.287041902542114}
+max_mem_GB 4.36
+{'epoch': 3, 'train_loss': 0.27953695586470306, 'val_loss': 0.22110043466091156, 'val_acc': 0.9139534831047058, 'sec': 49.222957611083984}
+max_mem_GB 4.36
+{'epoch': 4, 'train_loss': 0.22459423341712015, 'val_loss': 0.17246989905834198, 'val_acc': 0.9395349025726318, 'sec': 47.87521719932556}
+max_mem_GB 4.36
+{'epoch': 5, 'train_loss': 0.15546866616264718, 'val_loss': 0.20509707927703857, 'val_acc': 0.9209302067756653, 'sec': 48.176241874694824}
+max_mem_GB 4.36
+{'epoch': 6, 'train_loss': 0.11163533857611359, 'val_loss': 0.1422978639602661, 'val_acc': 0.9534883499145508, 'sec': 47.706695318222046}
+max_mem_GB 4.36
+{'epoch': 7, 'train_loss': 0.08552674914969773, 'val_loss': 0.18882334232330322, 'val_acc': 0.9372093081474304, 'sec': 46.217620611190796}
+max_mem_GB 4.36
+{'epoch': 8, 'train_loss': 0.06263849168527322, 'val_loss': 0.16270722448825836, 'val_acc': 0.9465116262435913, 'sec': 45.963239431381226}
+max_mem_GB 4.36
+{'epoch': 9, 'train_loss': 0.049842821428033174, 'val_loss': 0.11748157441616058, 'val_acc': 0.9581395387649536, 'sec': 46.20934462547302}
+max_mem_GB 4.36
+{'epoch': 10, 'train_loss': 0.04584463248487379, 'val_loss': 0.182339608669281, 'val_acc': 0.9488372206687927, 'sec': 45.89821743965149}
+max_mem_GB 4.36
+C:\Users\魏善东\Desktop\7009-as2\xai-series\05_lrp_brain_train_gpu.py:89: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load("outputs/best_model.pt"))
+test acc 0.7741116751269036 dedup acc 0.7156862745098039

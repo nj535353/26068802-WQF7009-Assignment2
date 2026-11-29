@@ -1,0 +1,17 @@
+{
+ "fit": 2440,
+ "val": 430,
+ "fit_per_class": {
+  "glioma_tumor": 702,
+  "meningioma_tumor": 699,
+  "no_tumor": 336,
+  "pituitary_tumor": 703
+ },
+ "val_per_class": {
+  "glioma_tumor": 124,
+  "meningioma_tumor": 123,
+  "no_tumor": 59,
+  "pituitary_tumor": 124
+ },
+ "test_exact_dup_of_train": 88
+}

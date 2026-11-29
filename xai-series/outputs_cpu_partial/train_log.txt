@@ -1,0 +1,15 @@
+class_to_idx train: {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+class_to_idx test : {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+n_train 2870 n_test 394
+{'fit': 2440, 'val': 430, 'fit_per_class': {'glioma_tumor': 702, 'meningioma_tumor': 699, 'no_tumor': 336, 'pituitary_tumor': 703}, 'val_per_class': {'glioma_tumor': 124, 'meningioma_tumor': 123, 'no_tumor': 59, 'pituitary_tumor': 124}, 'test_exact_dup_of_train': 88}
+{'epoch': 1, 'train_loss': 0.5125785106273948, 'val_loss': 0.28088095784187317, 'val_acc': 0.895348846912384, 'sec': 208.96526193618774}
+{'epoch': 2, 'train_loss': 0.14114745794261088, 'val_loss': 0.14018605649471283, 'val_acc': 0.934883713722229, 'sec': 186.57526850700378}
+{'epoch': 3, 'train_loss': 0.04711380870478441, 'val_loss': 0.21498174965381622, 'val_acc': 0.9325581192970276, 'sec': 185.4806661605835}
+{'epoch': 4, 'train_loss': 0.06964404587977428, 'val_loss': 0.2989533543586731, 'val_acc': 0.8976744413375854, 'sec': 190.47656059265137}
+{'epoch': 5, 'train_loss': 0.03028457744240753, 'val_loss': 0.17255203425884247, 'val_acc': 0.9511628150939941, 'sec': 174.43606638908386}
+{'epoch': 6, 'train_loss': 0.008121869438490067, 'val_loss': 0.14114895462989807, 'val_acc': 0.9651162624359131, 'sec': 179.49140906333923}
+{'epoch': 7, 'train_loss': 0.005303435347001946, 'val_loss': 0.5974737405776978, 'val_acc': 0.8930232524871826, 'sec': 174.4104278087616}
+{'epoch': 8, 'train_loss': 0.0034459525091912586, 'val_loss': 0.21211813390254974, 'val_acc': 0.9511628150939941, 'sec': 172.64937591552734}
+{'epoch': 9, 'train_loss': 7.90945435300437e-05, 'val_loss': 0.18404477834701538, 'val_acc': 0.9581395387649536, 'sec': 175.60522413253784}
+{'epoch': 10, 'train_loss': 3.4833995706605014e-05, 'val_loss': 0.17881374061107635, 'val_acc': 0.9558139443397522, 'sec': 184.14944624900818}
+test acc 0.7766497461928934 dedup acc 0.7124183006535948
